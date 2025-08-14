@@ -113,7 +113,7 @@ class MainActivity : AppCompatActivity() {
             Thread{
                 val tableBuilder = StringBuilder()
                 for(i in 1..20) {
-                    val result = numero * 1
+                    val result = numero * i
                     val linea = "$numero x $i = $result"
                     tableBuilder.append(linea)
                     handler.post{
